@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // NRD Kaze Mini on a Mechlovin' Zed60 hotswap PCB: WK Tsangan (7u) with a full
-// Backspace and split Right Shift. The ezra keymap plus a QWERTY base layer for
-// the gaming PC. Fn+1 selects Colemak and Fn+2 selects QWERTY; the choice is
-// written to EEPROM so it survives unplugging.
+// Backspace and split Right Shift. Fn+Backslash selects Colemak and Fn+Enter
+// selects QWERTY. The selection persists in EEPROM.
 
 #include QMK_KEYBOARD_H
 
