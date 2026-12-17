@@ -188,7 +188,7 @@ def main() -> int:
 
     parser = argparse.ArgumentParser(description="Update userspace compile_commands.json for QMK clangd support.")
     parser.add_argument("-kb", "--keyboard", help="Keyboard target, for example wilba_tech/wt65_h1")
-    parser.add_argument("-km", "--keymap", help="Keymap name, for example ezra")
+    parser.add_argument("-km", "--keymap", help="Keymap name, for example keycult_1_65")
     parser.add_argument("-e", "--env", action="append", default=[], help="Build environment override, KEY=VALUE")
     parser.add_argument("--all", action="store_true", help="Refresh every target listed in qmk.json")
     parser.add_argument("--replace-all", action="store_true", help="Discard the existing compile database before writing")

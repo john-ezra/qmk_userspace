@@ -1,4 +1,4 @@
-# NRD Kaze Mini (Mechlovin Zed60 Hotswap) Ezra Gaming Keymap
+# NRD Kaze Mini (Mechlovin Zed60 Hotswap) Gaming Keymap
 
 ## Layers
 
@@ -14,7 +14,7 @@ The keyboard stores the selection in EEPROM. On both layers, hold either right-s
 Enter the bootloader by holding `Esc` while plugging in USB, or press the reset button on the back of the PCB. It enumerates as `LeafLabs Zed60 Boot` (`1EAF:0003`).
 
 ```sh
-qmk flash -kb mechlovin/zed60/kaze_mini -km ezra_gaming
+qmk flash -kb mechlovin/zed60/kaze_mini -km kaze_mini_gaming
 ```
 
 This keymap's `rules.mk` sets `PROGRAM_CMD` to `tools/stm32duino_dfu.py` so dfu-util is never run for this board. The download ends with the bootloader reporting `dfuMANIFEST-WAIT-RESET` and nothing resets it. **Unplug and replug the keyboard to start the new firmware.**

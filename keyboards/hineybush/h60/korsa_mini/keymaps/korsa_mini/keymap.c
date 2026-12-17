@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
-// Merisi Korsa Mini: WKL with split Backspace and split Right Shift.
+// Rukia Korsa Mini: WKL with split Backspace and split Right Shift.
 
 #include QMK_KEYBOARD_H
 
